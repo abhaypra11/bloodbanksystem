@@ -21,7 +21,7 @@ A web-based Blood Bank Management System built with Java Servlets, JSP, JDBC and
 ## Setup Instructions
 
 ### 1. Clone the repository
-git clone https://github.com/yourusername/bloodbanksystem.git
+git clone https://github.com/abhaypra11/bloodbanksystem.git
 
 ### 2. Setup Database
 - Install PostgreSQL
