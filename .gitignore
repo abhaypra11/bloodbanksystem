@@ -1,0 +1,18 @@
+# Database credentials - NEVER push this
+src/main/java/com/bloodbank/util/DBConnection.java
+
+# Eclipse project files
+.classpath
+.project
+.settings/
+
+# Build output
+build/
+target/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
